@@ -1,0 +1,59 @@
+.update-container {
+  min-height: 100vh;
+  width:100vw;
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.update-form {
+  background: #ffffff;
+  width: 360px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+}
+
+.update-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.update-form label {
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.update-form input {
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.update-form input:focus {
+  border-color: #ff5e62;
+}
+
+.update-form button {
+  padding: 10px;
+  background-color: #ff5e62;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.update-form button:hover {
+  background-color: #e74c3c;
+}
+
+.login-warning {
+  text-align: center;
+  margin-top: 100px;
+}
